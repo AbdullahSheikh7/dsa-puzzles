@@ -1,5 +1,8 @@
 # Puzzle Cabinet
 
+**Live:** https://puzzle-cabinet-one.vercel.app
+**GitHub:** https://github.com/AbdullahSheikh7/dsa-puzzles
+
 Thirty interactive algorithmic puzzles adapted from **Algorithmic Puzzles** by Anany Levitin and Maria Levitin (Oxford University Press, 2011). Each puzzle is rebuilt as its own small interactive machine — not a generic quiz template — with puzzle-specific rules, validation, three progressive hints, and a gated worked solution.
 
 The site is completely static: plain HTML, CSS, and ES modules. There are no dependencies, no build step, and no network requests.
