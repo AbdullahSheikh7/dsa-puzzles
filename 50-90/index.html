@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Puzzle Cabinet — forty-one interactive algorithmic puzzles adapted from Anany and Maria Levitin's Algorithmic Puzzles.">
+  <title>Puzzle Cabinet — 41 Interactive Algorithmic Puzzles</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Puzzle Cabinet home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="4" width="24" height="24" rx="4"></rect>
+          <path d="M10 22 L10 10 L22 22 L22 10"></path>
+        </svg>
+      </span>
+      <span class="brand-text"><strong>Puzzle Cabinet</strong><small>Algorithmic puzzles, unlocked</small></span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#/" data-nav="catalog">Cabinet</a>
+      <a href="#/about" data-nav="about">About</a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <p>Adapted from <cite>Algorithmic Puzzles</cite> by Anany Levitin and Maria Levitin (Oxford University Press, 2011). Built as an interactive study companion.</p>
+    <p class="footer-dim">No answers were harmed in the making of this cabinet.</p>
+  </footer>
+
+  <dialog id="confirm-dialog" class="dialog">
+    <form method="dialog" class="dialog-card">
+      <h2 id="dialog-title">Are you sure?</h2>
+      <p id="dialog-body"></p>
+      <div class="dialog-actions">
+        <button class="btn ghost" value="cancel" id="dialog-cancel" type="submit">Keep trying</button>
+        <button class="btn primary" value="confirm" id="dialog-confirm" type="submit">Reveal</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
