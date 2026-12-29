@@ -2,11 +2,19 @@
   "name": "puzzle-cabinet",
   "private": true,
   "type": "module",
-  "description": "Thirty interactive algorithmic puzzles adapted from Algorithmic Puzzles (Levitin & Levitin, 2011).",
+  "description": "Two collections of interactive algorithmic puzzles (71 total) adapted from Algorithmic Puzzles by Anany and Maria Levitin (2011).",
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
-    "serve": "node scripts/serve.mjs",
-    "smoke": "node tests/smoke-browser.mjs",
-    "qa": "node tests/qa-browser.mjs"
+    "serve": "node 50-90/scripts/serve.mjs 8765 .",
+    "serve:1-30": "node 1-30/scripts/serve.mjs 8765",
+    "serve:50-90": "node 50-90/scripts/serve.mjs 8765",
+    "test": "node --test 1-30/tests/*.test.mjs 50-90/tests/*.test.mjs",
+    "test:1-30": "node --test 1-30/tests/*.test.mjs",
+    "test:50-90": "node --test 50-90/tests/*.test.mjs",
+    "smoke": "node 50-90/tests/smoke-browser.mjs",
+    "smoke:1-30": "node 1-30/tests/smoke-browser.mjs",
+    "smoke:50-90": "node 50-90/tests/smoke-browser.mjs",
+    "qa": "node 50-90/tests/qa-browser.mjs",
+    "qa:1-30": "node 1-30/tests/qa-browser.mjs",
+    "qa:50-90": "node 50-90/tests/qa-browser.mjs"
   }
 }
